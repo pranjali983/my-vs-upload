@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+  <style>
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial;
+    }
+
+    .box {
+      width: 300px;
+      background: white;
+      padding: 20px;
+      text-align: center;
+      margin: 100px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+
+    input {
+      width: 90%;
+      padding: 8px;
+      margin: 5px;
+    }
+
+    button {
+      padding: 8px 15px;
+      margin: 5px;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .add {
+      background-color: green;
+    }
+
+    .sub {
+      background-color: red;
+    }
+
+    h3 {
+      color: blue;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h3>Simple Calculator</h3>
+
+  <input type="number" id="num1" placeholder="First Number">
+  <input type="number" id="num2" placeholder="Second Number">
+
+  <br>
+
+  <button class="add" onclick="add()">Add (+)</button>
+  <button class="sub" onclick="sub()">Subtract (-)</button>
+
+  <h4 id="result">Result: </h4>
+</div>
+
+<script>
+  function add() {
+    var a = Number(num1.value);
+    var b = Number(num2.value);
+    result.innerHTML = "Result: " + (a + b);
+  }
+
+  function sub() {
+    var a = Number(num1.value);
+    var b = Number(num2.value);
+    result.innerHTML = "Result: " + (a - b);
+  }
+</script>
+
+</body>
+</html>
